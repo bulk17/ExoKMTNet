@@ -27,10 +27,17 @@
     <nav>
       <a href="index.html">Home</a>
       <a href="stats.html">Statistics</a>
-      <a href="modeling.html">Modeling</a>
+      <a href="modeling/index.php" id="modelingLink" target="_blank" rel="noopener">Modeling</a>
       <a href="index.html#about">About</a>
       <button class="theme-toggle" id="themeToggle" type="button">🌓 Theme</button>
     </nav>
+    <script>
+    // The modeling archive is a PHP app in modeling/ beside this site on the
+    // KMTNet server. The GitHub Pages mirror can't run PHP, so link out from there.
+    if (/\.github\.io$/.test(location.hostname)) {
+      document.getElementById("modelingLink").href = "https://kmtnet.kasi.re.kr/exoKMTNet/modeling/index.php";
+    }
+    </script>
   </div>
 
   <section class="hero">

@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# The modeling archive (private repo bulk17/ExoKMTNet-modeling) is cloned
+# into this folder on the server; keep it out of this public repo.
+/modeling/
