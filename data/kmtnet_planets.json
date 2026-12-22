@@ -1199,8 +1199,8 @@
   },
   {
     "seq": 41,
-    "name": "OGLE-2018BLG-1011L b",
-    "host_guess": "OGLE-2018BLG-1011L",
+    "name": "OGLE-2018-BLG-1011L b",
+    "host_guess": "OGLE-2018-BLG-1011L",
     "ads_link": "https://ui.adsabs.harvard.edu/abs/2019AJ....158..114H/abstract",
     "title": "OGLE-2018-BLG-1011Lb,c: Microlensing Planetary System with Two Giant Planets Orbiting a Low-mass Star",
     "pub_year": 2019,
@@ -1229,8 +1229,8 @@
   },
   {
     "seq": 42,
-    "name": "OGLE-2018BLG-1011L c",
-    "host_guess": "OGLE-2018BLG-1011L",
+    "name": "OGLE-2018-BLG-1011L c",
+    "host_guess": "OGLE-2018-BLG-1011L",
     "ads_link": "https://ui.adsabs.harvard.edu/abs/2019AJ....158..114H/abstract",
     "title": "OGLE-2018-BLG-1011Lb,c: Microlensing Planetary System with Two Giant Planets Orbiting a Low-mass Star",
     "pub_year": 2019,
